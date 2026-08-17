@@ -1,239 +1,78 @@
-# Sidebar links
-email: peterolympushpiri@icloud.com  # YOUR EMAIL
-phone: +263 78 414 0899   # YOUR PHONE NUMBER
-timezone: Africa/Harare   # YOUR TIMEZONE (Zimbabwe)
-citizenship: Zimbabwean   # YOUR CITIZENSHIP
-website: https://peterphiri.vercel.app  # YOUR WEBSITE
-linkedin: peter-olympus-phiri     # YOUR LINKEDIN USERNAME
-xing:                     # Leave blank if you don't have
-github: olyphiri       # YOUR GITHUB USERNAME
-telegram: peterphiri     # YOUR TELEGRAM USERNAME (without @)
-gitlab:                   # Leave blank if you don't have
-bitbucket:                # Leave blank if you don't have
-bluesky:                  # Leave blank if you don't have
-twitter: @peterphiri     # YOUR TWITTER HANDLE
-stack-overflow:           # Leave blank if you don't have
-codewars:                 # Leave blank if you don't have
-goodreads:                # Leave blank if you don't have
-mastodon:                 # Leave blank if you don't have
-hackerrank:               # Leave blank if you don't have
-leetcode:                 # Leave blank if you don't have
-pdf: /assets/cv-peter-olympus-phiri.pdf  # YOUR PDF CV LINK
+# Personal Information
+name: Peter Online
+email: your-email@example.com
+phone: +263 77 123 4567
+location: Harare, Zimbabwe
+github: olyphiri
+linkedin: your-linkedin
+twitter: your-twitter
 
+# Languages
 languages:
-  title: Languages
-  info:
-  - idiom: English
-    level: Full Professional Proficiency
-  - idiom: Shona
+  - name: English
+    level: Fluent
+  - name: Shona
     level: Native
-  - idiom: Ndebele
+  - name: Ndebele
     level: Conversational
 
-# Education Section
+# Education
 education:
-  title: Education
-  info:
-  - degree: Bachelor of Business Management and Information Technology Honours
-    university: Catholic University of Zimbabwe
-    location: Zimbabwe
-    dates: 2019 - 2023
+  - degree: BSc Computer Science
+    school: University of Zimbabwe
+    location: Harare, Zimbabwe
+    years: 2014 - 2018
     details: |
-      - Comprehensive program combining business management principles with information technology
-      - Focused on financial services, business operations, and digital solutions
-      - Developed strong analytical and strategic planning capabilities
-  
-  - degree: Advanced Level & Ordinary Level
-    university: Nyangani High School
-    location: Zimbabwe
-    dates: 2011 - June 2017
-    details: |
-      - Completed both Advanced Level and Ordinary Level education
-      - Strong foundation in business studies and mathematics
-      - Developed essential communication and analytical skills
+      Graduated with Upper Second Class Honors
+      Specialized in Web Development and Database Systems
 
-# Experience Section
+# Experience
 experience:
-  title: Experience
-  info:
-  - role: Loan Officer | Business Development, Digital Marketing & Process Audit Associate
-    company: Omama Finance | Head Office
-    location: Zimbabwe
-    dates: 2025 - Present
+  - role: Senior Full Stack Developer
+    company: Tech Solutions Zimbabwe
+    location: Harare, Zimbabwe
+    years: 2021 - Present
     details: |
-      - Manage full loan lifecycle: client onboarding, credit assessment, disbursement, monitoring, collections, and recoveries; ensure strict adherence to lending policies and risk frameworks
-      - Develop and execute data-driven marketing strategies – digital campaigns, product promotions, and customer engagement initiatives; increase lead generation by 35% through targeted content
-      - Create high-impact marketing content (flyers, WhatsApp campaigns, online adverts) and manage company website to ensure accurate, conversion-focused messaging
-      - Oversee social media platforms, growing brand visibility and online customer acquisition
-      - Monitor portfolio performance, track repayment trends, and manage overdue accounts with proactive recovery plans
-      - Conduct end-to-end process audits to evaluate internal controls, identify inefficiencies, and recommend improvements that strengthen operational controls and risk mitigation
-  
-  - role: Branch Manager
-    company: KCI Management Consultants (Microfinancier)
-    location: Marondera, Zimbabwe
-    dates: September 2023 - December 2024
-    details: |
-      - Directed daily branch operations, supervised and mentored staff, improving team productivity by 25%
-      - Drove business expansion through client acquisition, relationship management, and targeted marketing campaigns
-      - Oversaw financial activities including cash flow control, reporting, and accountability; maintained full compliance with company policies and regulatory requirements
-      - Resolved complex customer escalations, sustaining high satisfaction and retention rates
-      - Monitored KPIs and implemented performance improvement strategies that boosted loan disbursement volumes
-      - Grew customer base by 40% through active business development and community engagement
-  
-  - role: Finance Officer
-    company: David & Donald Electricals
-    location: Zimbabwe
-    dates: June 2018 - Present
-    details: |
-      - Lead VAT registration and compliance, ensuring full adherence to tax laws and timely submission of statutory returns (VAT, PAYE, NSSA)
-      - Manage monthly payroll processing – deductions, bonuses, overtime, and employee benefits with 100% accuracy
-      - Review and approve budget proposals, align financial targets, and implement cost control measures that reduced operational expenses by 12%
-      - Collaborate with external auditors and internal teams to maintain precise financial records and prepare balance sheets/financial statements
-      - Identify opportunities for operational savings and enforce internal financial controls
-  
-  - role: UI/UX Developer & Digital Solutions Architect
-    company: Self-Employed | Remote
-    location: Zimbabwe
-    dates: March 2021 - Present
-    details: |
-      - Designed intuitive, responsive interfaces for corporate websites and web applications; conducted user research to improve experience and conversion
-      - Created wireframes, prototypes, and user flows that simplified navigation and boosted engagement
-      - Developed and deployed full websites: peterphiri.vercel.app, www.omamafinance.co.zw, www.yawhof.co.zw - improving digital presence and lead generation
-      - Provided end-to-end branding strategy: logo design, visual identity, and digital marketing tools for SMEs and microfinance institutions
-      - Optimized UX/UI for client objectives, resulting in average 40% increase in user retention across platforms
+      - Developed web applications for local businesses
+      - Led a team of 5 developers
+      - Implemented payment integrations
 
-# Skills Section
+  - role: Junior Developer
+    company: Innovate Hub
+    location: Harare, Zimbabwe
+    years: 2018 - 2021
+    details: |
+      - Built responsive websites
+      - Collaborated with designers
+      - Maintained existing websites
+
+# Skills
 skills:
-  title: Skills
-  tooltips:
-  - name: Credit Assessment & Loan Processing
-    level: 95
-  - name: Risk Analysis & Compliance Frameworks
+  - name: HTML5 & CSS3
     level: 90
-  - name: Client Relationship Management
-    level: 92
-  - name: Financial Reporting & P&L Management
-    level: 88
-  - name: Budgeting & Payroll Management
+  - name: JavaScript
     level: 85
-  - name: VAT & Statutory Returns Compliance
-    level: 87
-  - name: UI/UX Design (Figma, Adobe XD)
-    level: 85
-  - name: Web Development (HTML5, CSS3)
+  - name: Python
     level: 80
-  - name: Digital Marketing & Business Intelligence
-    level: 82
-  - name: Team Leadership & Strategic Planning
-    level: 90
-  - name: Process Auditing & Internal Controls
-    level: 88
-  - name: Stakeholder Engagement & Negotiation
-    level: 85
-  - name: Microsoft Office Suite
-    level: 90
-  - name: QuickBooks & Pastel
+  - name: React.js
+    level: 75
+  - name: Node.js
+    level: 70
+  - name: MySQL
+    level: 80
+  - name: MongoDB
+    level: 70
+  - name: Git & GitHub
     level: 85
 
-# Projects Section
+# Projects
 projects:
-  title: Projects
-  info:
-  - name: Professional Portfolio Website
-    platform: Vercel
-    description: |
-      My personal portfolio and CV website showcasing professional experience, skills, and achievements.
-      Features responsive design, SEO optimization, and comprehensive CV display.
-    link: https://peterphiri.vercel.app
-    tech: Jekyll, HTML5, CSS3, JavaScript
+  - name: E-commerce Platform
+    tech: React, Node.js, MongoDB
+    description: Full-featured e-commerce platform with payment integration
+    link: https://github.com/olyphiri/ecommerce
 
-  - name: Omama Finance Website
-    platform: Web
-    description: |
-      Corporate website for Omama Finance featuring loan products, company information, and client engagement tools.
-      Designed to improve digital presence and lead generation.
-    link: www.omamafinance.co.zw
-    tech: HTML5, CSS3, UI/UX Design, Content Management
-
-  - name: Yawhof Website
-    platform: Web
-    description: |
-      Website for Yawhof organization featuring responsive design and user-friendly navigation.
-      Enhanced digital presence and user engagement.
-    link: www.yawhof.co.zw
-    tech: HTML5, CSS3, UI/UX Design, Branding Strategy
-
-# Certifications
-certifications:
-  title: Certifications
-  info:
-  - name: Bachelor of Business Management and Information Technology Honours
-    issuer: Catholic University of Zimbabwe
-    date: 2023
-  - name: Advanced Level Certificate
-    issuer: Nyangani High School
-    date: 2017
-
-# Key Achievements
-achievements:
-  title: Key Achievements
-  info:
-  - "Grew customer base by 40% through active business development and community engagement"
-  - "Strengthened branch controls, achieving zero compliance audit findings"
-  - "Implemented performance tracking systems that increased team efficiency and loan turnaround speed"
-  - "Reduced operational expenses by 12% through strategic cost control measures"
-  - "Increased lead generation by 35% through targeted digital marketing content"
-  - "Achieved average 40% increase in user retention across digital platforms through UX/UI optimization"
-
-# Community Engagement
-community:
-  title: Community Engagement & Professional Affiliations
-  info:
-  - name: STEM Tutor
-    organization: After-School Program (Boys and Girls Clubs)
-    description: Volunteer instructor for tech literacy and mathematics
-  
-  - name: Community Development Initiatives
-    organization: Nyanga, Zimbabwe
-    description: Led financial literacy workshops for small business owners
-
-# Interests/Hobbies
-interests:
-  title: Interests
-  info:
-  - Digital Marketing & Branding
-  - UI/UX Design
-  - Financial Technology
-  - Business Development
-  - Community Development
-  - Technology Literacy
-  - Open Source Contribution
-  - Mentoring
-
-# References
-references:
-  title: References
-  info:
-  - name: Mr. Felix Gatsi
-    role: Chief Executive Officer
-    company: KCI Management Consultants
-    email: 
-    phone: +263 776 789 090 / +263 713 603 382
-  
-  - name: Ms. Talent Mudzimirema
-    role: Human Resource Officer
-    company: KCI Management Consultants
-    email: 
-    phone: +263 773 571 040
-  
-  - name: Mr. Tapiwa Mangwanya
-    role: Chief Executive Officer
-    company: Omama Finance
-    email: 
-    phone: +263 783 114 702
-  
-  - name: Mr. Donald Tafundikira
-    role: Engineer / Director
-    company: David and Donald Electricals
-    email: 
-    phone: +263 774 075 279
+  - name: ZIMRA FDMS Integration
+    tech: Python, Flask, ZIMRA API
+    description: Fiscalisation system for Zimbabwean businesses
+    link: https://github.com/olyphiri/zimra-fdms
