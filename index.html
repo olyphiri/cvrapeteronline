@@ -1,273 +1,256 @@
----
-layout: default
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peter Online - CV & Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #1a1a2e;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            padding-bottom: 30px;
+            border-bottom: 4px solid #f5c10a;
+            margin-bottom: 30px;
+        }
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #f5c10a, #006b3f);
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            color: white;
+        }
+        h1 { font-size: 36px; color: #1a1a2e; }
+        .title { color: #006b3f; font-size: 20px; font-weight: 600; margin-top: 5px; }
+        .location { color: #6b7280; font-size: 16px; margin-top: 5px; }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 20px 0 30px;
+        }
+        .contact-item { text-align: center; }
+        .contact-item a { color: #006b3f; text-decoration: none; font-weight: 500; }
+        .contact-item a:hover { text-decoration: underline; }
+        
+        .section { margin: 35px 0; }
+        .section h2 {
+            color: #1a1a2e;
+            border-left: 5px solid #f5c10a;
+            padding-left: 15px;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+        
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .skill-tag {
+            background: #f5c10a;
+            color: #1a1a2e;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        
+        .experience-item, .education-item, .project-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            border-left: 4px solid #006b3f;
+        }
+        .experience-item h3, .education-item h3, .project-item h3 {
+            color: #1a1a2e;
+            font-size: 18px;
+        }
+        .meta { color: #6b7280; font-size: 14px; margin: 5px 0 10px; }
+        .meta strong { color: #006b3f; }
+        ul { padding-left: 20px; margin-top: 10px; }
+        li { margin: 5px 0; color: #374151; line-height: 1.6; }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        .social-links a {
+            background: #1a1a2e;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            transition: all 0.3s;
+            font-weight: 500;
+        }
+        .social-links a:hover {
+            background: #006b3f;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,107,63,0.3);
+        }
+        
+        .footer {
+            text-align: center;
+            color: #6b7280;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e5e7eb;
+            font-size: 14px;
+        }
+        
+        @media (max-width: 600px) {
+            .container { padding: 20px; }
+            h1 { font-size: 28px; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .profile-img { width: 100px; height: 100px; font-size: 40px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="profile-img">👨‍💻</div>
+            <h1>Peter Online</h1>
+            <div class="title">Full Stack Developer</div>
+            <div class="location">📍 Harare, Zimbabwe</div>
+        </div>
 
-<div class="container">
-    <!-- Header Section -->
-    <div class="header">
-        <h1>Peter Olympus Phiri</h1>
-        <h2>Loan Officer | Business Development, Digital Marketing & Process Audit Associate</h2>
-        <p class="location">🇿🇼 Harare, Zimbabwe</p>
-        <p class="contact-info">
-            📧 <a href="mailto:peterolympushpiri@icloud.com">peterolympushpiri@icloud.com</a> | 
-            📞 <a href="tel:+263784140899">+263 78 414 0899</a>
-        </p>
-        <p class="links">
-            🌐 <a href="https://peterphiri.vercel.app">peterphiri.vercel.app</a> | 
-            🐙 <a href="https://github.com/olyphiri">github.com/olyphiri</a> | 
-            🔗 <a href="https://linkedin.com/in/peter-olympus-phiri">linkedin.com/in/peter-olympus-phiri</a>
-        </p>
+        <!-- Contact -->
+        <div class="contact-grid">
+            <div class="contact-item">📧 <a href="mailto:your-email@example.com">your-email@example.com</a></div>
+            <div class="contact-item">📞 <a href="tel:+263771234567">+263 77 123 4567</a></div>
+            <div class="contact-item">🐙 <a href="https://github.com/olyphiri">github.com/olyphiri</a></div>
+        </div>
+
+        <!-- About -->
+        <div class="section">
+            <h2>About Me</h2>
+            <p style="line-height: 1.8; color: #374151; font-size: 16px;">
+                Hi! I'm Peter, a passionate Full Stack Developer based in Harare, Zimbabwe. 
+                I love building web applications that solve real problems for businesses and individuals. 
+                With 5+ years of experience, I specialize in creating responsive, user-friendly applications 
+                using modern technologies.
+            </p>
+        </div>
+
+        <!-- Skills -->
+        <div class="section">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <span class="skill-tag">HTML5 & CSS3</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">React.js</span>
+                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">Django</span>
+                <span class="skill-tag">MySQL</span>
+                <span class="skill-tag">MongoDB</span>
+                <span class="skill-tag">Git & GitHub</span>
+                <span class="skill-tag">Docker</span>
+                <span class="skill-tag">AWS</span>
+                <span class="skill-tag">REST APIs</span>
+            </div>
+        </div>
+
+        <!-- Experience -->
+        <div class="section">
+            <h2>Professional Experience</h2>
+            
+            <div class="experience-item">
+                <h3>Senior Full Stack Developer</h3>
+                <div class="meta"><strong>Tech Solutions Zimbabwe</strong> | 2021 - Present</div>
+                <ul>
+                    <li>Developed and maintained web applications for local businesses</li>
+                    <li>Led a team of 5 developers on major projects</li>
+                    <li>Implemented payment integrations and fiscalisation systems</li>
+                    <li>Reduced website load times by 40% through optimization</li>
+                    <li>Mentored junior developers and conducted code reviews</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <h3>Junior Developer</h3>
+                <div class="meta"><strong>Innovate Hub</strong> | 2018 - 2021</div>
+                <ul>
+                    <li>Built responsive websites for clients across Africa</li>
+                    <li>Collaborated with designers and project managers</li>
+                    <li>Migrated legacy systems to modern frameworks</li>
+                    <li>Implemented SEO best practices</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Education -->
+        <div class="section">
+            <h2>Education</h2>
+            <div class="education-item">
+                <h3>BSc Computer Science</h3>
+                <div class="meta"><strong>University of Zimbabwe</strong> | 2014 - 2018</div>
+                <ul>
+                    <li>Graduated with Upper Second Class Honors</li>
+                    <li>Specialized in Web Development and Database Systems</li>
+                    <li>Final year project: E-commerce platform for local businesses</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Projects -->
+        <div class="section">
+            <h2>Projects</h2>
+            <div class="project-item">
+                <h3>E-commerce Platform</h3>
+                <div class="meta"><strong>Tech:</strong> React, Node.js, MongoDB, Stripe</div>
+                <p>Full-featured e-commerce platform with payment integration, user authentication, and admin dashboard.</p>
+            </div>
+            <div class="project-item">
+                <h3>ZIMRA FDMS Integration</h3>
+                <div class="meta"><strong>Tech:</strong> Python, Flask, ZIMRA API</div>
+                <p>Fiscalisation system for Zimbabwean businesses that integrates with ZIMRA's FDMS API with QR code generation.</p>
+            </div>
+        </div>
+
+        <!-- Social Links -->
+        <div class="section">
+            <h2>Connect With Me</h2>
+            <div class="social-links">
+                <a href="https://github.com/olyphiri">🐙 GitHub</a>
+                <a href="https://linkedin.com/in/yourusername">🔗 LinkedIn</a>
+                <a href="https://twitter.com/yourusername">🐦 Twitter</a>
+            </div>
+        </div>
+
+        <div class="footer">
+            © 2026 Peter Online | Built with ❤️ in Zimbabwe
+        </div>
     </div>
-
-    <!-- Professional Summary -->
-    <section class="summary">
-        <h2>Professional Summary</h2>
-        <p>
-            Results-driven professional with expertise in financial services, business development, 
-            digital marketing, and process auditing. Experienced in loan portfolio management, 
-            branch operations, financial compliance, and UI/UX design. Proven track record of 
-            driving business growth, improving operational efficiency, and leading teams to achieve 
-            organizational goals.
-        </p>
-    </section>
-
-    <!-- Education Section -->
-    <section class="education">
-        <h2>Education</h2>
-        <div class="edu-item">
-            <h3>Bachelor of Business Management and Information Technology Honours</h3>
-            <p class="institution">Catholic University of Zimbabwe</p>
-            <p class="date">2019 - 2023</p>
-        </div>
-        <div class="edu-item">
-            <h3>Advanced Level & Ordinary Level</h3>
-            <p class="institution">Nyangani High School</p>
-            <p class="date">2011 - June 2017</p>
-        </div>
-    </section>
-
-    <!-- Professional Experience Section -->
-    <section class="experience">
-        <h2>Professional Experience</h2>
-        
-        <div class="job">
-            <h3>Loan Officer | Business Development, Digital Marketing & Process Audit Associate</h3>
-            <p class="company">Omama Finance | Head Office</p>
-            <p class="location-date">Zimbabwe | 2025 - Present</p>
-            <ul>
-                <li>Manage full loan lifecycle: client onboarding, credit assessment, disbursement, monitoring, collections, and recoveries; ensure strict adherence to lending policies and risk frameworks</li>
-                <li>Develop and execute data-driven marketing strategies – digital campaigns, product promotions, and customer engagement initiatives; increase lead generation by 35% through targeted content</li>
-                <li>Create high-impact marketing content (flyers, WhatsApp campaigns, online adverts) and manage company website to ensure accurate, conversion-focused messaging</li>
-                <li>Oversee social media platforms, growing brand visibility and online customer acquisition</li>
-                <li>Monitor portfolio performance, track repayment trends, and manage overdue accounts with proactive recovery plans</li>
-                <li>Conduct end-to-end process audits to evaluate internal controls, identify inefficiencies, and recommend improvements that strengthen operational controls and risk mitigation</li>
-            </ul>
-        </div>
-
-        <div class="job">
-            <h3>Branch Manager</h3>
-            <p class="company">KCI Management Consultants (Microfinancier)</p>
-            <p class="location-date">Marondera, Zimbabwe | September 2023 - December 2024</p>
-            <ul>
-                <li>Directed daily branch operations, supervised and mentored staff, improving team productivity by 25%</li>
-                <li>Drove business expansion through client acquisition, relationship management, and targeted marketing campaigns</li>
-                <li>Oversaw financial activities including cash flow control, reporting, and accountability; maintained full compliance with company policies and regulatory requirements</li>
-                <li>Resolved complex customer escalations, sustaining high satisfaction and retention rates</li>
-                <li>Monitored KPIs and implemented performance improvement strategies that boosted loan disbursement volumes</li>
-            </ul>
-        </div>
-
-        <div class="job">
-            <h3>Finance Officer</h3>
-            <p class="company">David & Donald Electricals</p>
-            <p class="location-date">Zimbabwe | June 2018 - Present</p>
-            <ul>
-                <li>Lead VAT registration and compliance, ensuring full adherence to tax laws and timely submission of statutory returns (VAT, PAYE, NSSA)</li>
-                <li>Manage monthly payroll processing – deductions, bonuses, overtime, and employee benefits with 100% accuracy</li>
-                <li>Review and approve budget proposals, align financial targets, and implement cost control measures that reduced operational expenses by 12%</li>
-                <li>Collaborate with external auditors and internal teams to maintain precise financial records and prepare balance sheets/financial statements</li>
-                <li>Identify opportunities for operational savings and enforce internal financial controls</li>
-            </ul>
-        </div>
-
-        <div class="job">
-            <h3>UI/UX Developer & Digital Solutions Architect</h3>
-            <p class="company">Self-Employed | Remote</p>
-            <p class="location-date">Zimbabwe | March 2021 - Present</p>
-            <ul>
-                <li>Designed intuitive, responsive interfaces for corporate websites and web applications; conducted user research to improve experience and conversion</li>
-                <li>Created wireframes, prototypes, and user flows that simplified navigation and boosted engagement</li>
-                <li>Developed and deployed full websites: peterphiri.vercel.app, www.omamafinance.co.zw, www.yawhof.co.zw - improving digital presence and lead generation</li>
-                <li>Provided end-to-end branding strategy: logo design, visual identity, and digital marketing tools for SMEs and microfinance institutions</li>
-                <li>Optimized UX/UI for client objectives, resulting in average 40% increase in user retention across platforms</li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- Key Achievements Section -->
-    <section class="achievements">
-        <h2>Key Achievements</h2>
-        <ul>
-            <li>Grew customer base by 40% through active business development and community engagement</li>
-            <li>Strengthened branch controls, achieving zero compliance audit findings</li>
-            <li>Implemented performance tracking systems that increased team efficiency and loan turnaround speed</li>
-            <li>Reduced operational expenses by 12% through cost control measures</li>
-            <li>Increased lead generation by 35% through targeted marketing content</li>
-        </ul>
-    </section>
-
-    <!-- Core Competencies Section -->
-    <section class="competencies">
-        <h2>Core Competencies & Expertise</h2>
-        
-        <div class="comp-category">
-            <h3>Financial Services</h3>
-            <ul>
-                <li>Credit Assessment</li>
-                <li>Loan Processing</li>
-                <li>Risk Analysis</li>
-                <li>Client Relationship Management</li>
-                <li>P&L Management</li>
-                <li>Financial Reporting</li>
-                <li>Budgeting</li>
-                <li>Payroll Management</li>
-                <li>VAT Compliance</li>
-                <li>Statutory Returns</li>
-            </ul>
-        </div>
-
-        <div class="comp-category">
-            <h3>Technology & Digital</h3>
-            <ul>
-                <li>UI/UX Design</li>
-                <li>Web Development (HTML/CSS)</li>
-                <li>Branding Strategy</li>
-                <li>Digital Marketing</li>
-                <li>Business Intelligence Tools</li>
-                <li>Server Management</li>
-                <li>Analytics</li>
-            </ul>
-        </div>
-
-        <div class="comp-category">
-            <h3>Business Operations</h3>
-            <ul>
-                <li>Strategic Planning</li>
-                <li>Business Development</li>
-                <li>Operations Management</li>
-                <li>Cost Control</li>
-                <li>Negotiation</li>
-                <li>Process Auditing</li>
-                <li>Compliance Frameworks</li>
-            </ul>
-        </div>
-
-        <div class="comp-category">
-            <h3>Leadership & Communication</h3>
-            <ul>
-                <li>Team Leadership</li>
-                <li>Cross-functional Collaboration</li>
-                <li>Stakeholder Engagement</li>
-                <li>Change Management</li>
-                <li>High-impact Presentations</li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- Technical Proficiencies Section -->
-    <section class="technical-skills">
-        <h2>Technical Proficiencies</h2>
-        
-        <div class="tech-category">
-            <h3>Software</h3>
-            <ul>
-                <li>Microsoft Office Suite (Advanced)</li>
-                <li>Accounting Software (QuickBooks, Pastel)</li>
-                <li>Web Design Tools (Figma, Adobe XD)</li>
-                <li>Server Management Tools</li>
-            </ul>
-        </div>
-
-        <div class="tech-category">
-            <h3>Programming & Web</h3>
-            <ul>
-                <li>HTML5</li>
-                <li>CSS3</li>
-                <li>UI/UX Platforms</li>
-                <li>CMS (WordPress)</li>
-                <li>Version Control (Git)</li>
-            </ul>
-        </div>
-
-        <div class="tech-category">
-            <h3>Languages</h3>
-            <ul>
-                <li>English (Full Professional Proficiency)</li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- Community Engagement Section -->
-    <section class="community">
-        <h2>Community Engagement & Professional Affiliations</h2>
-        
-        <div class="community-item">
-            <h3>STEM Tutor</h3>
-            <p class="org">After-School Program (Boys and Girls Clubs)</p>
-            <p>Volunteer instructor for tech literacy and mathematics</p>
-        </div>
-
-        <div class="community-item">
-            <h3>Community Development Initiatives</h3>
-            <p class="org">Nyanga, Zimbabwe</p>
-            <p>Led financial literacy workshops for small business owners</p>
-        </div>
-    </section>
-
-    <!-- References Section -->
-    <section class="references">
-        <h2>References</h2>
-        
-        <div class="reference-item">
-            <p><strong>Mr. Felix Gatsi</strong></p>
-            <p>Chief Executive Officer</p>
-            <p>KCI Management Consultants</p>
-            <p>📞 <a href="tel:+263776789090">+263 776 789 090</a> / <a href="tel:+263713603382">+263 713 603 382</a></p>
-        </div>
-
-        <div class="reference-item">
-            <p><strong>Ms. Talent Mudzimirema</strong></p>
-            <p>Human Resource Officer</p>
-            <p>KCI Management Consultants</p>
-            <p>📞 <a href="tel:+263773571040">+263 773 571 040</a></p>
-        </div>
-
-        <div class="reference-item">
-            <p><strong>Mr. Tapiwa Mangwanya</strong></p>
-            <p>Chief Executive Officer</p>
-            <p>Omama Finance</p>
-            <p>📞 <a href="tel:+263783114702">+263 783 114 702</a></p>
-        </div>
-
-        <div class="reference-item">
-            <p><strong>Mr. Donald Tafundikira</strong></p>
-            <p>Engineer / Director</p>
-            <p>David and Donald Electricals</p>
-            <p>📞 <a href="tel:+263774075279">+263 774 075 279</a></p>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact">
-        <h2>Contact Me</h2>
-        <p>📧 <a href="mailto:peterolympushpiri@icloud.com">peterolympushpiri@icloud.com</a></p>
-        <p>📞 <a href="tel:+263784140899">+263 78 414 0899</a></p>
-        <p>📍 Harare, Zimbabwe</p>
-        
-        <div class="social-links">
-            <a href="https://github.com/olyphiri">GitHub</a>
-            <a href="https://linkedin.com/in/peter-olympus-phiri">LinkedIn</a>
-            <a href="https://peterphiri.vercel.app">Website</a>
-        </div>
-    </section>
-</div>
+</body>
+</html>
